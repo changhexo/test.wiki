@@ -67,6 +67,7 @@
 
 ### VIM括号自动补全：
     # 插入模式下：括号自动补全，Ctrl+l 插入新行
+    # 在/etc/vimrc文件末尾添加如下：
     inoremap ' ''<ESC>i
     inoremap " ""<ESC>i
     inoremap ( ()<ESC>i
