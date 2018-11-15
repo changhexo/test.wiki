@@ -55,12 +55,12 @@
 	rpm -ivh http://rpms.famillecollet.com/enterprise/remi-release-6.rpm
 	yum list --enablerepo=remi --enablerepo=remi-php56 | grep php
 
-### yum 安装 mysql5.7及以上版本
+### yum 安装mysql5.7及以上版本
 	# CentOS 7
 	rpm -ivh https://dev.mysql.com/get/mysql80-community-release-el7-1.noarch.rpm
 
 	# CentOS 6
 	rpm -ivh https://dev.mysql.com/get/mysql80-community-release-el6-1.noarch.rpm
 
-	# 默认安装 mysql8.0 可以去修改 yum 配置文件
+	# 默认安装mysql8.0可以去修改yum配置文件
 	yum list --enablerepo=mysql57-community | grep mysql57
