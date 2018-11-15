@@ -14,7 +14,7 @@
 * [VMware产品下载](https://my.vmware.com/zh/web/vmware/downloads)
 * [免费域名申请](http://www.dot.tk/zh/index.html)
 * [CentOS下载](https://www.centos.org/download/)
-* [MySql社区版下载(需要登陆)](https://dev.mysql.com/downloads/)
+* [MySql社区版下载](https://dev.mysql.com/downloads/)(需要登陆)
 * [Java下载(All)](https://www.java.com/en/download/manual.jsp)
 
 
