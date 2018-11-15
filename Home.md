@@ -1,21 +1,21 @@
 ### 科学上网：
 * [链接汇总](https://github.com/Alvin9999/new-pac/wiki)	
-* [ssr安卓下载](https://github.com/shadowsocksrr/shadowsocksr-android/releases)	
-* [ssr-win下载](https://github.com/shadowsocksrr/shadowsocksr-csharp/releases)		
-* [ssr-server下载](https://github.com/shadowsocksrr/shadowsocksr)
+* [SSR安卓下载](https://github.com/shadowsocksrr/shadowsocksr-android/releases)	
+* [SSR-WIN下载](https://github.com/shadowsocksrr/shadowsocksr-csharp/releases)		
+* [SSR-Server下载](https://github.com/shadowsocksrr/shadowsocksr)
 ### 其它网址：	
 * [JumpServer](http://docs.jumpserver.org/zh/docs/step_by_step.html)	
 * [被墙查询](https://www.checkgfw.com/)	
 * [证书检测](https://www.chinassl.net/ssltools/ssl-checker.html)	
 * [WHOIS查询](https://whois.icann.org/zh)	
 * [域名备案查询](http://www.miitbeian.gov.cn/publish/query/indexFirst.action)	
-* [Apple ID 真实地址获取](https://www.fakeaddressgenerator.com/)(用于注册美国Apple ID----下载国内被下架的APP)
-* [win 系统镜像下载](http://msdn.itellyou.cn/)
-* [VMware 产品下载](https://my.vmware.com/zh/web/vmware/downloads)
+* [Apple ID真实地址获取](https://www.fakeaddressgenerator.com/)(用于注册美国Apple ID----下载国内被下架的APP)
+* [WIN系统镜像下载](http://msdn.itellyou.cn/)
+* [VMware产品下载](https://my.vmware.com/zh/web/vmware/downloads)
 * [免费域名申请](http://www.dot.tk/zh/index.html)
-* [CentOS 下载](https://www.centos.org/download/)
-* [Mysql 社区版下载(需要登陆)](https://dev.mysql.com/downloads/)
-* [Java 下载(All)](https://www.java.com/en/download/manual.jsp)
+* [CentOS下载](https://www.centos.org/download/)
+* [Mysql社区版下载(需要登陆)](https://dev.mysql.com/downloads/)
+* [Java下载(All)](https://www.java.com/en/download/manual.jsp)
 
 
 ### 安装 pip :
