@@ -64,3 +64,12 @@
 
 	# 默认安装mysql8.0可以去修改yum配置文件
 	yum list --enablerepo=mysql57-community | grep mysql57
+
+### VIM括号自动补全：
+    # 插入模式下：括号自动补全，Ctrl+l 插入新行
+    inoremap ' ''<ESC>i
+    inoremap " ""<ESC>i
+    inoremap ( ()<ESC>i
+    inoremap [ []<ESC>i
+    inoremap { {<CR>}<ESC>O
+    inoremap <C-l> <Esc>o
