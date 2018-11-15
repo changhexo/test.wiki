@@ -9,7 +9,7 @@
 * [证书检测](https://www.chinassl.net/ssltools/ssl-checker.html)	
 * [WHOIS查询](https://whois.icann.org/zh)	
 * [域名备案查询](http://www.miitbeian.gov.cn/publish/query/indexFirst.action)	
-* [Apple ID 真实地址获取（用于注册美国Apple ID ---- 下载国内被下架的APP）](https://www.fakeaddressgenerator.com/)	
+* [Apple ID 真实地址获取](https://www.fakeaddressgenerator.com/)(用于注册美国Apple ID----下载国内被下架的APP)
 * [win 系统镜像下载](http://msdn.itellyou.cn/)
 * [VMware 产品下载](https://my.vmware.com/zh/web/vmware/downloads)
 * [免费域名申请](http://www.dot.tk/zh/index.html)
