@@ -1,8 +1,8 @@
 ### 科学上网：
-* [汇总](https://github.com/Alvin9999/new-pac/wiki)	
-* [ssr安卓](https://github.com/shadowsocksrr/shadowsocksr-android/releases)	
-* [ssr-win](https://github.com/shadowsocksrr/shadowsocksr-csharp/releases)		
-* [ssr-server](https://github.com/shadowsocksrr/shadowsocksr)
+* [链接汇总](https://github.com/Alvin9999/new-pac/wiki)	
+* [ssr安卓下载](https://github.com/shadowsocksrr/shadowsocksr-android/releases)	
+* [ssr-win下载](https://github.com/shadowsocksrr/shadowsocksr-csharp/releases)		
+* [ssr-server下载](https://github.com/shadowsocksrr/shadowsocksr)
 ### 其它网址：	
 * [JumpServer](http://docs.jumpserver.org/zh/docs/step_by_step.html)	
 * [被墙查询](https://www.checkgfw.com/)	
@@ -16,14 +16,16 @@
 * [CentOS 下载](https://www.centos.org/download/)
 * [Mysql 社区版下载(需要登陆)](https://dev.mysql.com/downloads/)
 * [Java 下载(All)](https://www.java.com/en/download/manual.jsp)
-* [免费域名解析（免费CDN, SSL(有效期10年), API支持）](https://www.cloudflare.com/)
-	NS: 根据账户生成不同的 NS
+
 
 ### 安装 pip :
     curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
     python get-pip.py
 
 ### 其它域名解析平台：
+    https://www.cloudflare.com/  免费域名解析（免费CDN, SSL(有效期10年), API支持）
+        NS: 根据账户生成不同的NS
+
     https://www.dns.com/
         免费账户NS： 
             ns1.dns.com
@@ -31,10 +33,12 @@
         付费账户NS： 
             v1.dns.com 
             v2.dns.com
+
     https://www.dnspod.cn/
         NS: 
             f1g1ns1.dnspod.net 
             f1g1ns2.dnspod.net
+
     https://www.dnsdun.com
        NS:
             ns1.dnsdun.com 
