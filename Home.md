@@ -10,7 +10,7 @@
 * [WHOIS查询](https://whois.icann.org/zh)	
 * [域名备案查询](http://www.miitbeian.gov.cn/publish/query/indexFirst.action)	
 * [Apple ID真实地址获取](https://www.fakeaddressgenerator.com/)(用于注册美国Apple ID----下载国内被下架的APP)
-* [Windows系统镜像下载](http://msdn.itellyou.cn/)
+* [Windows系统镜像下载](http://msdn.itellyou.cn/)(原版)
 * [VMware产品下载](https://my.vmware.com/zh/web/vmware/downloads)
 * [免费域名申请](http://www.dot.tk/zh/index.html)
 * [CentOS下载](https://www.centos.org/download/)
