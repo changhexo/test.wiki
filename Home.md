@@ -16,6 +16,7 @@
 * [CentOS下载](https://www.centos.org/download/)
 * [MySql社区版下载](https://dev.mysql.com/downloads/)(需要登陆)
 * [Java下载(All)](https://www.java.com/en/download/manual.jsp)
+* [Redis命令参考](http://doc.redisfans.com/)
 
 
 ### 安装 pip :
